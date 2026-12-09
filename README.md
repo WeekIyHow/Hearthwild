@@ -74,9 +74,9 @@ The game is about 2 GB, which is too large for GitHub, so it is hosted externall
 | | Minimum | Recommended |
 |---|---|---|
 | **OS** | Windows x64 | Windows x64 |
-| **CPU** | [e.g. Intel i3] | [e.g. Intel i5] |
+| **CPU** | [e.g. Intel i5-7] | 
 | **RAM** | [4 GB] | [8 GB] |
-| **GPU** | [e.g. GTX 750] | [e.g. GTX 1060] |
+| **GPU** | [any(not necessary)] | 
 | **Storage** | ~2 GB free (more for extracting) | |
 
 
